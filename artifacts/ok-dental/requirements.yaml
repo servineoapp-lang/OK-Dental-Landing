@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "Smooth section entry animations and transitions for premium SaaS feel"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/ok-dental/public/images/hero-illustration.png"
+    description: "A highly polished, abstract 3D illustration of a clean white glowing tooth or modern dental icon surrounded by soft floating geometric shapes (spheres, rings). The lighting should be soft studio lighting, with a color palette of pure white, soft sky blue (#0ea5e9), and subtle mint green accents. The background should be transparent. Premium SaaS aesthetic."
+    aspect_ratio: "1:1"
+
+notes:
+  - Pure frontend landing page application. No backend API is required.
+  - Using framer-motion for scroll-triggered entry animations.
+  - Smooth scroll is handled natively via CSS.
